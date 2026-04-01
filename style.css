@@ -1,0 +1,299 @@
+* {
+    padding: 0;
+    margin: 0 auto;
+    box-sizing: border-box;
+}
+
+
+
+.box {
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.pot {
+    width: 1236px;
+    height: 786px;
+}
+
+.p {
+    gap: 20px;
+    padding-left: 60px;
+    display: flex;
+    justify-content: flex-end;
+    align-items:center;
+
+}
+
+.slogo {
+    font-size: 18px;
+    font-weight: 400;
+}
+
+.logo {
+      width: 166px;
+    height: 30px;
+}
+
+
+
+.header {
+    padding-left: 200px;
+}
+
+.div {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 20px;
+}
+.logosh {
+width: 20px;
+height: 20px;
+}
+
+.srancho {
+    display: flex;
+    margin-top:20px ;
+    gap: 20px;
+}
+
+.por {
+    width: 148px;
+    height: 20px;
+    gap: 12px;
+}
+
+.toy {
+    display: flex;
+    justify-content: flex-start;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.wop {
+    width: 125px;
+    height: 24px;
+}
+
+.slovo {
+   font-weight: 400;
+   color: #555555;
+}
+
+
+
+
+.eror {
+    font-size: 24px;
+    font-weight: 600;
+    gap: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding-left: 300px;
+}
+
+.pol {
+    font-weight:600 ;
+    margin-top: 50px;
+    padding-left: 300px;
+}
+
+.pov {
+    padding-right: 50px;
+    
+}
+
+.pok {
+    font-weight: 600;
+    padding-left: 200px;
+}
+
+.pop {
+    width: 166px;
+    height: 30px;
+}
+
+.wop {
+    margin: auto;
+}
+
+.pow {
+    list-style-type: none;
+    display:flex;
+    gap: 5px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.top {
+    font-size: 32px;
+    font-weight: 600;
+}
+
+
+.slovog {
+    font-size: 18px;
+    font-weight: 400;
+}
+
+.button {
+    border-radius: 24px;
+    border: 4px #9D9D9D;
+    padding: 10px  20px;
+    font-size: 18px;
+    font-weight: 500;
+    color: #000000;
+    bottom: 10px;
+    top: 10px;
+    right: 24px;
+    left: 24pч;
+    display: flex;
+    justify-content:flex-end ;
+   margin-bottom: 180px;
+   margin-right: 500px;
+}
+
+.image-logopet {
+    width: 30px;
+    height: 30px;
+    display: flex;
+    
+}
+
+.image-logo {
+    width: 300px;
+    height: 300px;
+    border-radius: 20px;
+    gap: 20px;
+    border: 1px solid #EAEAEA;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    filter: drop-shadow(0 0 0.75rem  #00000040 );
+    font-size: 20px;
+    font-weight: 600;
+    flex-direction: column;
+}
+
+
+
+.logopetik {
+    display: flex;
+    justify-content:space-between ;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 100px;
+    margin-bottom: 40px;
+}
+
+
+.m {
+    margin-right: 120px;
+}
+
+
+
+.kkk {
+    margin-bottom: 80px;
+}
+
+
+
+.n {
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 120px;
+}
+
+
+.p {
+   color: #FF782D; 
+   padding-right: 40px;
+}
+
+
+
+.card-image {
+    width: 300px;
+    height: 181px;
+    display: flex;
+   flex-direction: column;
+    
+    gap: 20px;
+    border-radius: 20px;
+    background-color: #F5F5F5;
+    border: black;
+}
+
+.b {
+    margin-bottom:5px ;
+}
+
+.card-logo {
+    font-size: 32px;
+    margin-bottom: 20px;
+    margin-top: 50px;
+    font-weight: 600;
+    color: #FF782D;
+}
+
+.card-title {
+    font-size: 18px;
+    font-weight: 500;
+    color: #000000;
+}
+
+.albom {
+    display: flex;
+    justify-content:space-between ;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-bottom: 90px;
+    
+}
+
+
+.ht {
+    width: 50px;
+    height: 50px;
+    color: #FF782D;
+}
